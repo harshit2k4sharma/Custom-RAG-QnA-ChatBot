@@ -16,6 +16,7 @@ chromadb
 # Embedding Models
 
 sentence-transformers
+langchain-huggingface
 
 # Document Loaders dependencies
 
@@ -23,6 +24,11 @@ pypdf
 unstructured
 beautifulsoup4
 lxml
+docx2txt
+
+# Retrieval utilities
+
+rank_bm25
 
 # Text Processing
 
